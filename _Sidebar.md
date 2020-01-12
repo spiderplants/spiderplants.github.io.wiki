@@ -6,3 +6,4 @@
 # Projects
 * Privacy Policies
 * FTC
+* Alt-text
